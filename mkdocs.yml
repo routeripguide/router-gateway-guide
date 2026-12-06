@@ -16,6 +16,7 @@ theme:
 
 nav:
   - 'Gateway Troubleshooting': index.md
+  - 'Switch Port & Subnet Segmentation': gateway-atlas.md
 
 markdown_extensions:
   - tables
